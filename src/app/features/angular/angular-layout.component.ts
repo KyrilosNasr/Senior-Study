@@ -4,12 +4,35 @@ import { TreeNode } from 'primeng/api';
 import { SidebarConfig } from '../../shared/components/sidebar/sidebar.component';
 import { FeatureLayoutComponent } from '../../shared/components/feature-layout/feature-layout.component';
 import { getIconForLabel } from '../../shared/config/icon-mapping.config';
+import { provideIcons } from '@ng-icons/core';
+import { 
+  faSolidSignal, 
+  faSolidPenToSquare, 
+  faSolidPlug, 
+  faSolidListOl, 
+  faSolidCodeBranch, 
+  faSolidDatabase, 
+  faSolidTable, 
+  faSolidWindowMaximize 
+} from '@ng-icons/font-awesome/solid';
 
 @Component({
   selector: 'app-angular-layout',
   standalone: true,
   imports: [CommonModule, FeatureLayoutComponent],
   templateUrl: './angular-layout.component.html',
+  providers: [
+    provideIcons({ 
+      faSolidSignal, 
+      faSolidPenToSquare, 
+      faSolidPlug, 
+      faSolidListOl, 
+      faSolidCodeBranch, 
+      faSolidDatabase, 
+      faSolidTable, 
+      faSolidWindowMaximize 
+    })
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class AngularLayoutComponent {

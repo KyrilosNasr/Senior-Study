@@ -21,7 +21,7 @@
     "lint:fix": "eslint src --ext .ts,.html --fix",
     "format": "prettier --write \"src/**/*.{ts,html,scss,json}\"",
     "format:check": "prettier --check \"src/**/*.{ts,html,scss,json}\"",
-    "analyze": "webpack-bundle-analyzer dist/senior-study/browser/stats.json",
+    "analyze": "npx esbuild-visualizer --metadata dist/senior-study/stats.json --open",
     "prepare": "husky install"
   },
   "private": true,
@@ -58,6 +58,7 @@
     "@testing-library/angular": "^18.1.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@types/jasmine": "~5.1.0",
+    "esbuild-visualizer": "^0.7.0",
     "eslint": "^9.39.1",
     "fast-check": "^4.3.0",
     "husky": "^9.1.7",
@@ -69,7 +70,6 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "lint-staged": "^16.2.6",
     "prettier": "^3.6.2",
-    "typescript": "~5.8.2",
-    "webpack-bundle-analyzer": "^4.10.2"
+    "typescript": "~5.8.2"
   }
 }

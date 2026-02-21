@@ -4,12 +4,33 @@ import { TreeNode } from 'primeng/api';
 import { SidebarConfig } from '../../shared/components/sidebar/sidebar.component';
 import { FeatureLayoutComponent } from '../../shared/components/feature-layout/feature-layout.component';
 import { getIconForLabel } from '../../shared/config/icon-mapping.config';
+import { provideIcons } from '@ng-icons/core';
+import { 
+  faSolidCode, 
+  faSolidShieldHalved, 
+  faSolidGear, 
+  faSolidWrench, 
+  faSolidStar, 
+  faSolidBolt, 
+  faSolidTableColumns 
+} from '@ng-icons/font-awesome/solid';
 
 @Component({
   selector: 'app-typescript-layout',
   standalone: true,
   imports: [CommonModule, FeatureLayoutComponent],
   templateUrl: './typescript-layout.component.html',
+  providers: [
+    provideIcons({ 
+      faSolidCode, 
+      faSolidShieldHalved, 
+      faSolidGear, 
+      faSolidWrench, 
+      faSolidStar, 
+      faSolidBolt, 
+      faSolidTableColumns 
+    })
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class TypeScriptLayoutComponent {
