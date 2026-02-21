@@ -4,12 +4,27 @@ import { TreeNode } from 'primeng/api';
 import { SidebarConfig } from '../../shared/components/sidebar/sidebar.component';
 import { FeatureLayoutComponent } from '../../shared/components/feature-layout/feature-layout.component';
 import { getIconForLabel } from '../../shared/config/icon-mapping.config';
+import { provideIcons } from '@ng-icons/core';
+import { 
+  faSolidLock, 
+  faSolidSitemap, 
+  faSolidTableColumns, 
+  faSolidEyeSlash 
+} from '@ng-icons/font-awesome/solid';
 
 @Component({
   selector: 'app-oop-layout',
   standalone: true,
   imports: [CommonModule, FeatureLayoutComponent],
   templateUrl: './oop-layout.component.html',
+  providers: [
+    provideIcons({ 
+      faSolidLock, 
+      faSolidSitemap, 
+      faSolidTableColumns, 
+      faSolidEyeSlash 
+    })
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class OopLayoutComponent {

@@ -265,6 +265,22 @@ npm run build:analyze   # Build and analyze bundle size
 
 ---
 
+## 🚀 Performance Analysis
+
+### Webpack Bundle Analyzer
+Visualize the size of your Angular application's bundles to identify and optimize large dependencies.
+
+#### Run Analysis
+```bash
+npm run build:analyze
+```
+This command will:
+1. Build the application with the `--stats-json` flag.
+2. Generate a `stats.json` file in `dist/senior-study/`.
+3. Launch an interactive treemap in your default browser at `http://localhost:8888`.
+
+---
+
 ## 💻 Tech Stack
 
 | Category | Technology | Version |
@@ -351,9 +367,9 @@ npm run build
 | RxJS Patterns | 17 | 17 | ✅ Complete |
 | Angular Features | 8 | 8 | ✅ Complete |
 | State Management | 0 | 6 | 📋 Planned |
-| Performance | 0 | 5 | 📋 Planned |
+| Performance | 1 | 5 | 🏗️ In Progress |
 
-**Total: 42 topics implemented**
+**Total: 43 topics implemented**
 
 ---
 

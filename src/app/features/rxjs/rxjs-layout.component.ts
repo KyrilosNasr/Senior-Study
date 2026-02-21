@@ -4,12 +4,51 @@ import { TreeNode } from 'primeng/api';
 import { SidebarConfig } from '../../shared/components/sidebar/sidebar.component';
 import { FeatureLayoutComponent } from '../../shared/components/feature-layout/feature-layout.component';
 import { getIconForLabel } from '../../shared/config/icon-mapping.config';
+import { provideIcons } from '@ng-icons/core';
+import { 
+  faSolidCirclePlus, 
+  faSolidArrowRightArrowLeft, 
+  faSolidFilter, 
+  faSolidWandMagicSparkles, 
+  faSolidTriangleExclamation, 
+  faSolidWrench, 
+  faSolidBullhorn, 
+  faSolidGear, 
+  faSolidBars, 
+  faSolidShieldHalved, 
+  faSolidGauge, 
+  faSolidLock, 
+  faSolidPencil, 
+  faSolidPlug, 
+  faSolidDatabase, 
+  faSolidBolt 
+} from '@ng-icons/font-awesome/solid';
 
 @Component({
   selector: 'app-rxjs-layout',
   standalone: true,
   imports: [CommonModule, FeatureLayoutComponent],
   templateUrl: './rxjs-layout.component.html',
+  providers: [
+    provideIcons({ 
+      faSolidCirclePlus, 
+      faSolidArrowRightArrowLeft, 
+      faSolidFilter, 
+      faSolidWandMagicSparkles, 
+      faSolidTriangleExclamation, 
+      faSolidWrench, 
+      faSolidBullhorn, 
+      faSolidGear, 
+      faSolidBars, 
+      faSolidShieldHalved, 
+      faSolidGauge, 
+      faSolidLock, 
+      faSolidPencil, 
+      faSolidPlug, 
+      faSolidDatabase, 
+      faSolidBolt 
+    })
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class RxjsLayoutComponent {

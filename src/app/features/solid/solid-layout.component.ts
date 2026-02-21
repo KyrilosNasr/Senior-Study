@@ -4,12 +4,29 @@ import { TreeNode } from 'primeng/api';
 import { SidebarConfig } from '../../shared/components/sidebar/sidebar.component';
 import { FeatureLayoutComponent } from '../../shared/components/feature-layout/feature-layout.component';
 import { getIconForLabel } from '../../shared/config/icon-mapping.config';
+import { provideIcons } from '@ng-icons/core';
+import { 
+  faSolidBox, 
+  faSolidUnlock, 
+  faSolidArrowRightArrowLeft, 
+  faSolidAlignJustify, 
+  faSolidArrowsUpDown 
+} from '@ng-icons/font-awesome/solid';
 
 @Component({
   selector: 'app-solid-layout',
   standalone: true,
   imports: [CommonModule, FeatureLayoutComponent],
   templateUrl: './solid-layout.component.html',
+  providers: [
+    provideIcons({ 
+      faSolidBox, 
+      faSolidUnlock, 
+      faSolidArrowRightArrowLeft, 
+      faSolidAlignJustify, 
+      faSolidArrowsUpDown 
+    })
+  ],
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class SolidLayoutComponent {
